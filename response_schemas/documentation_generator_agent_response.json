@@ -1,0 +1,58 @@
+{
+  "agent_name": "Documentation Generator Agent",
+  "agent_id": "6997e116ea437a36da81643f",
+  "description": "Takes roadmap change inputs and generates a structured, version-controlled roadmap document following the selected template format. Assigns version numbers and timestamps.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "document_title": "string",
+    "version_number": "string",
+    "template_type": "string",
+    "created_date": "string",
+    "executive_summary": "string",
+    "document_content": "string",
+    "changes_summary": [
+      {
+        "feature_name": "string",
+        "status": "string",
+        "priority": "string",
+        "description": "string",
+        "timeline": "string",
+        "impact": "string"
+      }
+    ],
+    "next_steps": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "document_title": "sample string",
+    "version_number": "sample string",
+    "template_type": "sample string",
+    "created_date": "sample string",
+    "executive_summary": "sample string",
+    "document_content": "sample string",
+    "changes_summary": [
+      {
+        "feature_name": "sample string",
+        "status": "sample string",
+        "priority": "sample string",
+        "description": "sample string",
+        "timeline": "sample string",
+        "impact": "sample string"
+      }
+    ],
+    "next_steps": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "agent_name": "Documentation Generator Agent",
+  "agent_id": "6997e116ea437a36da81643f",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": true,
+  "response_schema": {
+    "document_title": "string",
+    "version_number": "string",
+    "template_type": "string",
+    "created_date": "string",
+    "executive_summary": "string",
+    "document_content": "string",
+    "changes_summary": [
+      {
+        "feature_name": "string",
+        "status": "string",
+        "priority": "string",
+        "description": "string",
+        "timeline": "string",
+        "impact": "string"
+      }
+    ],
+    "next_steps": ["string"]
+  }
+}

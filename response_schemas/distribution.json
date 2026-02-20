@@ -1,0 +1,27 @@
+{
+  "agent_name": "Distribution Agent",
+  "agent_id": "6997e127d5fa166f31128740",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "response_schema": {
+    "distribution_summary": "string",
+    "total_sent": "number",
+    "emails_sent": [
+      {
+        "recipient_email": "string",
+        "segment": "string",
+        "subject": "string",
+        "status": "string",
+        "sent_at": "string",
+        "message_preview": "string"
+      }
+    ],
+    "failed_emails": [
+      {
+        "recipient_email": "string",
+        "error": "string"
+      }
+    ]
+  }
+}

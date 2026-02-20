@@ -1,0 +1,68 @@
+{
+  "agent_name": "Version Comparison Agent",
+  "agent_id": "6997e116198ee3dea8b199f5",
+  "description": "Analyzes two selected document versions, identifies additions, removals, and modifications, and produces a structured change summary with highlighted differences.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "comparison_title": "string",
+    "version_a": "string",
+    "version_b": "string",
+    "summary": "string",
+    "total_changes": "number",
+    "additions": [
+      {
+        "item": "string",
+        "details": "string",
+        "category": "string"
+      }
+    ],
+    "removals": [
+      {
+        "item": "string",
+        "details": "string",
+        "category": "string"
+      }
+    ],
+    "modifications": [
+      {
+        "item": "string",
+        "before": "string",
+        "after": "string",
+        "category": "string"
+      }
+    ],
+    "impact_assessment": "string"
+  },
+  "example_response": {
+    "comparison_title": "sample string",
+    "version_a": "sample string",
+    "version_b": "sample string",
+    "summary": "sample string",
+    "total_changes": 0,
+    "additions": [
+      {
+        "item": "sample string",
+        "details": "sample string",
+        "category": "sample string"
+      }
+    ],
+    "removals": [
+      {
+        "item": "sample string",
+        "details": "sample string",
+        "category": "sample string"
+      }
+    ],
+    "modifications": [
+      {
+        "item": "sample string",
+        "before": "sample string",
+        "after": "sample string",
+        "category": "sample string"
+      }
+    ],
+    "impact_assessment": "sample string"
+  }
+}

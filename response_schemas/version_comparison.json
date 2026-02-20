@@ -1,0 +1,37 @@
+{
+  "agent_name": "Version Comparison Agent",
+  "agent_id": "6997e116198ee3dea8b199f5",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "response_schema": {
+    "comparison_title": "string",
+    "version_a": "string",
+    "version_b": "string",
+    "summary": "string",
+    "total_changes": "number",
+    "additions": [
+      {
+        "item": "string",
+        "details": "string",
+        "category": "string"
+      }
+    ],
+    "removals": [
+      {
+        "item": "string",
+        "details": "string",
+        "category": "string"
+      }
+    ],
+    "modifications": [
+      {
+        "item": "string",
+        "before": "string",
+        "after": "string",
+        "category": "string"
+      }
+    ],
+    "impact_assessment": "string"
+  }
+}

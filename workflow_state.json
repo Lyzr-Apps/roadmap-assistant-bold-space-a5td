@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "documentation_generator": {
+      "agent_id": "6997e116ea437a36da81643f",
+      "name": "Documentation Generator Agent",
+      "has_file_output": true
+    },
+    "version_comparison": {
+      "agent_id": "6997e116198ee3dea8b199f5",
+      "name": "Version Comparison Agent",
+      "has_file_output": false
+    },
+    "distribution": {
+      "agent_id": "6997e127d5fa166f31128740",
+      "name": "Distribution Agent",
+      "has_file_output": false,
+      "tools": ["GMAIL_SEND_EMAIL"]
+    }
+  }
+}

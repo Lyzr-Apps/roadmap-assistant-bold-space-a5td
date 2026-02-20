@@ -1,0 +1,48 @@
+{
+  "agent_name": "Distribution Agent",
+  "agent_id": "6997e127d5fa166f31128740",
+  "description": "Composes stakeholder-appropriate emails based on approved documents and stakeholder segment selections, then sends via Gmail with distribution tracking metadata.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "distribution_summary": "string",
+    "total_sent": "number",
+    "emails_sent": [
+      {
+        "recipient_email": "string",
+        "segment": "string",
+        "subject": "string",
+        "status": "string",
+        "sent_at": "string",
+        "message_preview": "string"
+      }
+    ],
+    "failed_emails": [
+      {
+        "recipient_email": "string",
+        "error": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "distribution_summary": "sample string",
+    "total_sent": 0,
+    "emails_sent": [
+      {
+        "recipient_email": "sample string",
+        "segment": "sample string",
+        "subject": "sample string",
+        "status": "sample string",
+        "sent_at": "sample string",
+        "message_preview": "sample string"
+      }
+    ],
+    "failed_emails": [
+      {
+        "recipient_email": "sample string",
+        "error": "sample string"
+      }
+    ]
+  }
+}

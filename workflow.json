@@ -1,0 +1,15 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "PM Roadmap Changes", "nodeCategory": "input"},
+    {"id": "doc_generator", "type": "Agent", "label": "Documentation Generator Agent", "nodeCategory": "agent"},
+    {"id": "version_comparator", "type": "Agent", "label": "Version Comparison Agent", "nodeCategory": "agent"},
+    {"id": "distribution_agent", "type": "Agent", "label": "Distribution Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Stakeholder Distribution", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "doc_generator"},
+    {"source": "doc_generator", "target": "version_comparator"},
+    {"source": "version_comparator", "target": "distribution_agent"},
+    {"source": "distribution_agent", "target": "output_node"}
+  ]
+}
